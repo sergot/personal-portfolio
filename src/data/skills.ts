@@ -20,13 +20,19 @@ export const skills: Skill[] = [
     name: 'Go',
     icon: 'SiGo',
     category: 'Backend',
-    frameworks: ['Gin', 'Echo', 'GORM', 'Testify', 'Ent', 'Generics']
+    frameworks: ['Gin', 'Echo', 'sqlc', 'GORM', 'Testify', 'Ent', 'Generics']
+  },
+  {
+    name: 'Rust',
+    icon: 'SiRust',
+    category: 'Backend',
+    frameworks: ['Tokio', 'Anyhow', 'Clap']
   },
   {
     name: 'Perl',
     icon: 'GiCamel',
     category: 'Backend',
-    frameworks: ['Mojolicious', 'Dancer', 'DBI', 'Moose', 'Raku', 'OTRS', 'CPAN']
+    frameworks: []
   },
   {
     name: 'React',
@@ -62,25 +68,13 @@ export const skills: Skill[] = [
     name: 'Kubernetes',
     icon: 'SiKubernetes',
     category: 'DevOps & Cloud',
-    frameworks: ['Helm', 'Prometheus', 'Grafana', 'kubectl', 'Operators']
+    frameworks: ['Helm', 'kubectl', 'Operators']
   },
   {
-    name: 'AWS',
+    name: 'Cloud Platforms',
     icon: 'SiAmazon',
     category: 'DevOps & Cloud',
-    frameworks: []
-  },
-  {
-    name: 'Azure',
-    icon: 'VscAzure',
-    category: 'DevOps & Cloud',
-    frameworks: []
-  },
-  {
-    name: 'Google Cloud',
-    icon: 'SiGooglecloud',
-    category: 'DevOps & Cloud',
-    frameworks: []
+    frameworks: ['AWS', 'Azure', 'Google Cloud']
   },
   {
     name: 'CI/CD',
@@ -123,6 +117,12 @@ export const skills: Skill[] = [
     icon: 'SiApachekafka',
     category: 'Databases & Data',
     frameworks: []
+  },
+  {
+    name: 'Observability',
+    icon: 'SiGrafana',
+    category: 'Tools & Methodologies',
+    frameworks: ['Prometheus', 'Grafana']
   },
   {
     name: 'Git',

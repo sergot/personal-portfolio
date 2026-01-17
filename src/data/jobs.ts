@@ -13,14 +13,15 @@ export interface Job {
 export const jobs: Job[] = [
   {
     id: 'job1',
-    title: 'Senior Software Developer & DevOps Engineer',
+    title: 'Senior Site Reliability Engineer',
     company: 'Adobe',
     location: 'Remote, Poland',
     type: 'Full-time',
-    startDate: '2024',
+    startDate: 'Jul 2024',
     endDate: 'Present',
     description: [
   'Designed and implemented a fully functional, dynamic application load & stress testing framework in Kubernetes using Helm with AI-powered report generation and optimization suggestions',
+  'Contributed to the implementation of a Kubernetes Operator in Go to automate complex deployment workflows',
   'Designed and implemented alert automation for Adobe Experience Manager (Cloud Service) reducing manual intervention',
   'Engineered and optimized performance testing pipelines, identifying bottlenecks pre-production',
   'Drove adoption of SRE best practices across teams, improving reliability and MTTR',
@@ -34,8 +35,8 @@ export const jobs: Job[] = [
     company: 'Zabka NANO',
     location: 'Remote, Poland',
     type: 'Full-time',
-    startDate: '2023',
-    endDate: '2024',
+    startDate: 'Jan 2023',
+    endDate: 'Apr 2024',
     description: [
       'Built Poland\'s first autonomous convenience store network (https://zabkagroup.com/convenience/nano/) enabling 24/7 staffless shopping',
       'Architected core FastAPI microservices powering real-time store operations',
@@ -51,8 +52,8 @@ export const jobs: Job[] = [
     company: 'ZAGENO',
     location: 'Remote, Poland',
     type: 'Full-time',
-    startDate: '2022',
-    endDate: '2022',
+    startDate: 'Aug 2022',
+    endDate: 'Dec 2022',
     description: [
       'Developed high-throughput marketplace microservices with Apache Kafka & FastAPI',
       'Refactored legacy Django monolith, incrementally migrating to FastAPI & Spring microservices',
@@ -68,8 +69,8 @@ export const jobs: Job[] = [
     company: 'Adzuna',
     location: 'Remote, Poland',
     type: 'Full-time',
-    startDate: '2018',
-    endDate: '2022',
+    startDate: 'Sep 2018',
+    endDate: 'Jul 2022',
     description: [
       'Led delivery of strategic UK government job-search platform with direct stakeholder collaboration',
       'Designed scalable multi-region data ingestion & processing pipelines',
@@ -83,8 +84,8 @@ export const jobs: Job[] = [
     company: 'Sidnet',
     location: 'Remote, Poland',
     type: 'Full-time',
-    startDate: '2016',
-    endDate: '2018',
+    startDate: 'Sep 2016',
+    endDate: 'Oct 2018',
     description: [
       'Delivered custom OTRS enterprise extensions improving ticket resolution time 35%',
       'Designed RESTful APIs integrating 10+ external systems',
@@ -99,8 +100,8 @@ export const jobs: Job[] = [
     company: 'Allegro',
     location: 'Poznań, Poland',
     type: 'Full-time',
-    startDate: '2014',
-    endDate: '2016',
+    startDate: 'Jan 2014',
+    endDate: 'Jun 2016',
     description: [
       'Contributed to Poland\'s largest e-commerce platform at scale',
       'Developed responsive React UI components elevating user experience',

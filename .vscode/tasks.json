@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Generate Resume PDF",
+			"type": "shell",
+			"command": "npm run pdf",
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}

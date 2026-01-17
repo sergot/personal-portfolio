@@ -286,6 +286,10 @@ async function generatePDF(): Promise<void> {
                   <span>${personal.location}</span>
                 </div>
                 <div class="contact-item">
+                  <i class="fas fa-phone"></i>
+                  <a href="tel:${personal.phone}">${personal.phone}</a>
+                </div>
+                <div class="contact-item">
                   <i class="fas fa-envelope"></i>
                   <a href="mailto:${personal.email}">${personal.email}</a>
                 </div>

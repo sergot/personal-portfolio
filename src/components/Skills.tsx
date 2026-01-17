@@ -27,6 +27,8 @@ import {
   SiTestinglibrary,
   SiDiagramsdotnet,
   SiGithubactions,
+  SiRust,
+  SiGrafana,
 } from 'react-icons/si';
 import { VscAzure } from 'react-icons/vsc';
 import { GiCamel } from "react-icons/gi";
@@ -57,6 +59,8 @@ const iconComponents = {
   SiTestinglibrary,
   SiDiagramsdotnet,
   SiGithubactions,
+  SiRust,
+  SiGrafana,
 };
 
 export default function Skills() {
